@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yo, I'm FrostBlaze40
 
-<!--
-**FrostBlaze40/FrostBlaze40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer who loves open source
 
-Here are some ideas to get you started:
+> Good morning, I'm a software developer. Learning Spanish & Malay. Writes C++. Enjoys baking bread and rock climbing. 🎸 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Go, Java, SQL & PostgreSQL, Kotlin & Android, Kotlin, C, Go & Docker
+- CLI design
+- debugging
+- 🔨 Building a data pipeline
+- 📚 Learning JavaScript and PHP
+
+_Have a good one!_
